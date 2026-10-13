@@ -78,4 +78,6 @@ The registry name of this server is `com.getloggerhead/loggerhead`.
 
 The `loggerhead-mcp` bridge and the files in this repository are under the [MIT licence](LICENSE).
 
+The bridge contains open-source Swift packages. The `.mcpb` bundle has `Acknowledgements.txt` with the licence text and the notice text of each package.
+
 The bridge connects to Loggerhead, a proprietary Mac app by Rubics Code (ABN 40 440 756 434), Australia. The app has a free tier, and the source of the app is not public. The [Loggerhead terms of service](https://getloggerhead.com/terms) apply to the app.
