@@ -53,6 +53,8 @@ The bridge finds the app by itself on a fixed ladder of local ports. You set no 
 | `query_improvements` | List the telemetry-lint findings: noisy logs, unbounded labels, secrets, lost trace context. |
 | `list_lint_rules` | List the lint rules of a workspace with their state, thresholds, exceptions, ignored findings, and recent changes. |
 | `query_ai_findings` | List the findings of the last AI analysis run. It does not start a run. |
+| `query_agent_sessions` | List the sessions of coding agents and LLM apps with their tokens, tool calls, and cost. Pro only. |
+| `query_agent_usage` | Sum the tokens and the cost of agents by session, model, agent, or tool, to find what costs the most. Pro only. |
 | `set_lint_rule_enabled` | Switch a lint rule on or off for a workspace, with a reason. |
 | `set_lint_threshold` | Set one threshold of a lint rule for a workspace, with a reason. |
 | `reset_lint_threshold` | Put one threshold of a lint rule back to its default, with a reason. |
